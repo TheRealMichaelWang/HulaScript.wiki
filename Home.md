@@ -21,3 +21,10 @@ Welcome to the HulaScript wiki! This is your home for all HulaScript documentati
 * The Standard Library
   * Method Overview
   * Data Structures
+* Data Types
+  * Numerical Data Types (Doubles, Rationals)
+  * Closures
+  * Tables
+  * Foreign-Objects and Foreign Functions
+* Miscellaneous
+  * Suppressing warnings 
