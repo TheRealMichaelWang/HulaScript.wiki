@@ -9,7 +9,9 @@ Welcome to the HulaScript wiki! This is your home for all HulaScript documentati
   * Try...Catch
 * Functions and Closures
   * Function Declarations
+    * Variadic Function Declarations
   * Lambda Declarations
+  * Calling Variadic Functions
 * Classes
   * Property Declarations
   * Constructors and Auto-Constructors
@@ -20,9 +22,9 @@ Welcome to the HulaScript wiki! This is your home for all HulaScript documentati
   * Table Methods
 * The Standard Library
   * Method Overview
-  * Data Structures
+  * Importing Modules and Foreign Shared Libraries(.dll, .so)
 * Data Types
-  * Numerical Data Types (Doubles, Rationals)
+  * Numerical Data Types(Doubles, Rationals)
   * Closures
   * Tables
   * Foreign-Objects and Foreign Functions
