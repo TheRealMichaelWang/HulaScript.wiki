@@ -1,6 +1,9 @@
 Welcome to the HulaScript wiki! This is your home for all HulaScript documentation.
 
 # Language 
+* Asynchronous Operations and Multithreading
+  * Overview of Green Threads
+  * Overview of the `async` and `await` keyword
 * Control Structures
   * If...Elif...Else
   * While...End
