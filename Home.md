@@ -1,11 +1,12 @@
 Welcome to the HulaScript wiki! This is your home for all HulaScript documentation.
 
 # Language 
-* Asynchronous Operations and Green Threads
-  * Overview of Green Threads
-  * Overview of the `async` and `await` keyword
-* Control Structures
-  * If...Elif...Else
+* [Asynchronous Operations and Green Threads](https://github.com/TheRealMichaelWang/HulaScript/wiki/Asynchronous-Operations-and-Green-Threads)
+  * [Overview of Green Threads](https://github.com/TheRealMichaelWang/HulaScript/wiki/Asynchronous-Operations-and-Green-Threads#overview-of-green-threads)
+  * [Overview of `async`](https://github.com/TheRealMichaelWang/HulaScript/wiki/Asynchronous-Operations-and-Green-Threads#the-async-call-qualifier)
+  * [Overview of `await`](https://github.com/TheRealMichaelWang/HulaScript/wiki/Asynchronous-Operations-and-Green-Threads#the-await-keyword)
+* [Control Structures](https://github.com/TheRealMichaelWang/HulaScript/wiki/Control-Structures)
+  * [If...Elif...Else](https://github.com/TheRealMichaelWang/HulaScript/wiki/Control-Structures#ifelifelse-blocks)
   * While...End
   * Do...While
   * For
