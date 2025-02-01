@@ -1,7 +1,7 @@
 Welcome to the HulaScript wiki! This is your home for all HulaScript documentation.
 
 # Language 
-* Asynchronous Operations and Multithreading
+* Asynchronous Operations and Green Threads
   * Overview of Green Threads
   * Overview of the `async` and `await` keyword
 * Control Structures
@@ -25,6 +25,7 @@ Welcome to the HulaScript wiki! This is your home for all HulaScript documentati
   * Table Methods
 * The Standard Library
   * Method Overview
+  * Class Overview
   * Importing Modules and Foreign Shared Libraries(.dll, .so)
 * Data Types
   * Numerical Data Types(Doubles, Rationals)
